@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=RAJAN%20PRAJAPATI&fontSize=44&fontColor=ffffff&animation=fadeIn&color=0:0a0000,25:ff0040,55:ff1b6b,80:0a0a0a,100:1a001a" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=RAJAN%20PRAJAPATI&fontSize=48&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20Engineer%20%7C%20Security%20Researcher&descSize=18&descAlignY=60&fontColor=ffffff&animation=fadeIn&color=0:0f0c29,25:7c3aed,50:ec4899,75:f59e0b,100:06b6d4" width="100%"/>
 
 </div>
 
@@ -16,16 +16,16 @@
 ### Rajan Prajapati
 **Software Engineer • Backend Engineer • Ethical Hacker • Security Tester • Bug Hunter**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=700&color=FF1B6B&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+Backend+Engineer+%F0%9F%92%BB;Python+%2B+FastAPI+%2B+Django+%2B+React;Cybersecurity+Enthusiast+%F0%9F%94%B4;Security+Testing+%26+VAPT;Authentication+%26+Authorization+Specialist;Web+%26+API+Security+Researcher;CTF+Player+%F0%9F%90%BC;Learn+%E2%86%92+Build+%E2%86%92+Test+%E2%86%92+Secure" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=700&color=06B6D4&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+Backend+Engineer+%F0%9F%92%BB;Python+%2B+FastAPI+%2B+Django+%2B+React;Cybersecurity+Enthusiast+%F0%9F%94%B4;Security+Testing+%26+VAPT;Authentication+%26+Authorization+Specialist;Web+%26+API+Security+Researcher;CTF+Player+%F0%9F%90%BC;Learn+%E2%86%92+Build+%E2%86%92+Test+%E2%86%92+Secure" alt="Typing animation"/>
 
 <a href="https://github.com/Rajan8795">
-<img src="https://img.shields.io/badge/GitHub-Rajan8795-ff0040?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/GitHub-Rajan8795-7c3aed?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
 </a>
 <a href="https://www.linkedin.com/in/rajanprajapati8795/">
-<img src="https://img.shields.io/badge/LinkedIn-Rajan_Prajapati-ff1b6b?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/LinkedIn-Rajan_Prajapati-06b6d4?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a"/>
 </a>
 <a href="https://leetcode.com/u/Rajan_Prajapati/">
-<img src="https://img.shields.io/badge/LeetCode-Rajan__Prajapati-ff0040?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/LeetCode-Rajan__Prajapati-ec4899?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0a0a0a"/>
 </a>
 <a href="https://profile.hackthebox.com/profile/019c526e-791f-7191-8c4b-765e34d264d1">
 <img src="https://img.shields.io/badge/HackTheBox-Profile-9fef00?style=for-the-badge&logo=hackthebox&logoColor=black&labelColor=0a0a0a"/>
@@ -37,15 +37,39 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/Rajan8795?style=for-the-badge&logo=github&label=FOLLOWERS&color=ff0040&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Repositories-15-ff1b6b?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://komarev.com/ghpvc/?username=Rajan8795&style=for-the-badge&color=ff0040&labelColor=0a0a0a&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/Rajan8795?style=for-the-badge&logo=github&label=FOLLOWERS&color=7c3aed&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FRajan8795&query=%24.public_repos&label=REPOSITORIES&style=for-the-badge&color=06b6d4&labelColor=0a0a0a&logo=github"/>
+<img src="https://komarev.com/ghpvc/?username=Rajan8795&style=for-the-badge&color=7c3aed&labelColor=0a0a0a&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
 <div align="center">
+
+<a href="#about"><img src="https://img.shields.io/badge/ABOUT-7c3aed?style=for-the-badge&labelColor=0a0a0a"/></a>
+<a href="#engineering"><img src="https://img.shields.io/badge/ENGINEERING-06b6d4?style=for-the-badge&labelColor=0a0a0a"/></a>
+<a href="#experience"><img src="https://img.shields.io/badge/EXPERIENCE-ec4899?style=for-the-badge&labelColor=0a0a0a"/></a>
+<a href="#certifications"><img src="https://img.shields.io/badge/CERTIFICATES-f59e0b?style=for-the-badge&labelColor=0a0a0a"/></a>
+<a href="#software-projects"><img src="https://img.shields.io/badge/PROJECTS-10b981?style=for-the-badge&labelColor=0a0a0a"/></a>
+<a href="#achievements"><img src="https://img.shields.io/badge/ACHIEVEMENTS-3b82f6?style=for-the-badge&labelColor=0a0a0a"/></a>
+<a href="#connect"><img src="https://img.shields.io/badge/CONNECT-ef4444?style=for-the-badge&labelColor=0a0a0a"/></a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-10b981?style=flat-square&logo=statuspage&logoColor=white"/>
+<img src="https://img.shields.io/badge/Location-Ghaziabad%2C%20India-3b82f6?style=flat-square&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/B.Tech-CSE%202028-7c3aed?style=flat-square"/>
+<img src="https://img.shields.io/badge/CGPA-8.33%2F10-f59e0b?style=flat-square"/>
+<img src="https://img.shields.io/badge/Focus-Backend%20%7C%20AI%20%7C%20Security-ec4899?style=flat-square"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<a name="about"></a>
 
 ## 👨‍💻 ABOUT ME
 
@@ -130,6 +154,39 @@ AI-focused Computer Science undergraduate (B.Tech, 2028) who builds reliable, pr
 ---
 
 <div align="center">
+
+### ⚡ TECH AT A GLANCE
+
+<img src="https://skillicons.dev/icons?i=python,java,js,react,tailwind,fastapi,django,postgres,mongodb,mysql,pytorch,tensorflow,sklearn,git,github,linux,postman,burpsuite,kali,html,css&perline=11" />
+
+</div>
+
+<table>
+<tr>
+<td width="50%">
+
+#### 🔭 Currently Working On
+- 📜 **RegChrono** — amendment-aware RBI regulation Q&A
+- 🔍 **LoanLens** — loan agreement & KFS verifier
+- 🚩 CTFs & web/API security practice on HackTheBox
+
+</td>
+<td width="50%">
+
+#### 🎯 Focus Areas
+- ⚙️ Production-grade backend systems (FastAPI, Django)
+- 🤖 LLM systems, RAG & evaluation
+- 🔐 Identity, access control & API security
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+<a name="engineering"></a>
 
 ## 💻 SOFTWARE & BACKEND ENGINEERING
 
@@ -224,6 +281,8 @@ AI-focused Computer Science undergraduate (B.Tech, 2028) who builds reliable, pr
 
 <div align="center">
 
+<a name="experience"></a>
+
 # 🎓 EXPERIENCE
 
 <table>
@@ -285,6 +344,8 @@ AI-focused Computer Science undergraduate (B.Tech, 2028) who builds reliable, pr
 
 <div align="center">
 
+<a name="certifications"></a>
+
 # 🏅 CTF & CERTIFICATIONS
 
 <table>
@@ -345,12 +406,12 @@ Practical tasks completed: *Create a Website • Financial Cybersecurity • Sty
 <br>
 
 <a href="https://www.theforage.com/completion-certificates/2sNmYuurxgpFYawco/wJMjCSKFhuj97x6F3_2sNmYuurxgpFYawco_tnCZfgSjvR6BXWWem_1797523028892_completion_certificate.pdf">
-<img src="https://img.shields.io/badge/VERIFY%20CERTIFICATE-ff0040?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/VERIFY%20CERTIFICATE-10b981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=0a0a0a"/>
 </a>
 
 <br><br>
 
-<img src="Commonwealth-forage-certificate.jpg" width="100%" alt="Commonwealth Bank Software Engineering Job Simulation Certificate (Forage)"/>
+<img src="Commonwealth_certificate.jpg" width="100%" alt="Commonwealth Bank Software Engineering Job Simulation Certificate (Forage)"/>
 
 </td>
 
@@ -366,7 +427,7 @@ Practical tasks completed: *Create a Website • Financial Cybersecurity • Sty
 
 <br>
 
-<img src="ml-datascience-certificate.jpg" width="100%" alt="CodeSquadz ML and Data Science Certificate"/>
+<img src="Rajan_Prajapati_s_Certificate.jpg" width="100%" alt="CodeSquadz ML and Data Science Certificate"/>
 
 </td>
 
@@ -380,6 +441,8 @@ Practical tasks completed: *Create a Website • Financial Cybersecurity • Sty
 ---
 
 <div align="center">
+
+<a name="education"></a>
 
 # 🏫 EDUCATION
 
@@ -405,7 +468,7 @@ Practical tasks completed: *Create a Website • Financial Cybersecurity • Sty
 
 # 🧪 SECURITY TESTING WORKFLOW
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=100&text=RECON%20%E2%86%92%20ENUMERATE%20%E2%86%92%20TEST%20%E2%86%92%20VALIDATE%20%E2%86%92%20REMEDIATE&fontSize=20&fontColor=ffffff&color=0:1a0000,50:330014,100:0a0a0a&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=100&text=RECON%20%E2%86%92%20ENUMERATE%20%E2%86%92%20TEST%20%E2%86%92%20VALIDATE%20%E2%86%92%20REMEDIATE&fontSize=20&fontColor=ffffff&color=0:7c3aed,50:ec4899,100:06b6d4&animation=fadeIn" />
 
 </div>
 
@@ -522,11 +585,11 @@ ACCESS DECISION
 
 ### 🔴 WEB TESTING
 
-<img src="https://img.shields.io/badge/Burp%20Suite-ff0040?style=for-the-badge&logo=burpsuite&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/OWASP%20ZAP-ff1b6b?style=for-the-badge&logo=owasp&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/SQLMap-ff0040?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Nikto-ff1b6b?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Gobuster-ff0040?style=for-the-badge&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Burp%20Suite-3b82f6?style=for-the-badge&logo=burpsuite&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/OWASP%20ZAP-ef4444?style=for-the-badge&logo=owasp&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/SQLMap-8b5cf6?style=for-the-badge&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Nikto-7c3aed?style=for-the-badge&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Gobuster-06b6d4?style=for-the-badge&labelColor=0a0a0a"/>
 
 </td>
 
@@ -534,10 +597,10 @@ ACCESS DECISION
 
 ### 🌸 NETWORK
 
-<img src="https://img.shields.io/badge/Nmap-ff0040?style=for-the-badge&logo=nmap&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Wireshark-ff1b6b?style=for-the-badge&logo=wireshark&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Netcat-ff0040?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/cURL-ff1b6b?style=for-the-badge&logo=curl&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Nmap-ec4899?style=for-the-badge&logo=nmap&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Wireshark-f59e0b?style=for-the-badge&logo=wireshark&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Netcat-10b981?style=for-the-badge&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/cURL-3b82f6?style=for-the-badge&logo=curl&logoColor=white&labelColor=0a0a0a"/>
 
 </td>
 
@@ -545,11 +608,11 @@ ACCESS DECISION
 
 ### 🖤 SECURITY LABS
 
-<img src="https://img.shields.io/badge/Metasploit-ff0040?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Hydra-ff1b6b?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Hashcat-ff0040?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/John-ff1b6b?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Kali%20Linux-ff0040?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Metasploit-ef4444?style=for-the-badge&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Hydra-8b5cf6?style=for-the-badge&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Hashcat-7c3aed?style=for-the-badge&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/John-06b6d4?style=for-the-badge&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Kali%20Linux-ec4899?style=for-the-badge&logo=kalilinux&logoColor=white&labelColor=0a0a0a"/>
 <img src="https://img.shields.io/badge/HackTheBox-9fef00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
 
 </td>
@@ -572,11 +635,11 @@ ACCESS DECISION
 
 ### 🔴 LANGUAGES & BACKEND
 
-<img src="https://img.shields.io/badge/Python-ff0040?style=for-the-badge&logo=python&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Java-ff1b6b?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/JavaScript-ff0040?style=for-the-badge&logo=javascript&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/FastAPI-ff1b6b?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Django-ff0040?style=for-the-badge&logo=django&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Python-f59e0b?style=for-the-badge&logo=python&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Java-10b981?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/JavaScript-3b82f6?style=for-the-badge&logo=javascript&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/FastAPI-ef4444?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Django-8b5cf6?style=for-the-badge&logo=django&logoColor=white&labelColor=0a0a0a"/>
 
 </td>
 
@@ -584,11 +647,11 @@ ACCESS DECISION
 
 ### 🌸 FRONTEND & DATABASES
 
-<img src="https://img.shields.io/badge/React-ff0040?style=for-the-badge&logo=react&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-ff1b6b?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/PostgreSQL-ff0040?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/MongoDB-ff1b6b?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/MySQL-ff0040?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/React-7c3aed?style=for-the-badge&logo=react&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06b6d4?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/PostgreSQL-ec4899?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/MongoDB-f59e0b?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/MySQL-10b981?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0a0a0a"/>
 
 </td>
 
@@ -596,13 +659,13 @@ ACCESS DECISION
 
 ### 🖤 ML / AI & TOOLS
 
-<img src="https://img.shields.io/badge/PyTorch-ff0040?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/TensorFlow-ff1b6b?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Scikit--learn-ff0040?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/LangChain-ff1b6b?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Git-ff0040?style=for-the-badge&logo=git&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Postman-ff1b6b?style=for-the-badge&logo=postman&logoColor=white&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/Linux-ff0040?style=for-the-badge&logo=linux&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/PyTorch-3b82f6?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/TensorFlow-ef4444?style=for-the-badge&logo=tensorflow&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Scikit--learn-8b5cf6?style=for-the-badge&logo=scikitlearn&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/LangChain-7c3aed?style=for-the-badge&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Git-06b6d4?style=for-the-badge&logo=git&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Postman-ec4899?style=for-the-badge&logo=postman&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/Linux-f59e0b?style=for-the-badge&logo=linux&logoColor=white&labelColor=0a0a0a"/>
 
 </td>
 
@@ -614,6 +677,8 @@ ACCESS DECISION
 ---
 
 <div align="center">
+
+<a name="security-projects"></a>
 
 # 🛡️ SECURITY PROJECTS
 
@@ -633,7 +698,7 @@ Transaction risk analysis, security evidence and blockchain security concepts.
 <br>
 
 <a href="https://github.com/Rajan8795/CCC-project-day1">
-<img src="https://img.shields.io/badge/REPO-ff0040?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/REPO-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
 </a>
 <a href="https://sheild-five.vercel.app/">
 <img src="https://img.shields.io/badge/LIVE%20DEMO-333333?style=for-the-badge&labelColor=0a0a0a"/>
@@ -654,7 +719,7 @@ Browser-based password strength analysis and security awareness.
 <br>
 
 <a href="https://github.com/Rajan8795/password-strengthchecker">
-<img src="https://img.shields.io/badge/REPO-ff0040?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/REPO-3b82f6?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
 </a>
 <a href="https://password-strengthchecker.vercel.app/">
 <img src="https://img.shields.io/badge/LIVE%20DEMO-333333?style=for-the-badge&labelColor=0a0a0a"/>
@@ -719,6 +784,8 @@ Practical security labs, CTF-style learning, web/API testing and security experi
 
 <div align="center">
 
+<a name="software-projects"></a>
+
 # 🚀 SOFTWARE & BACKEND PROJECTS
 
 <table>
@@ -737,7 +804,7 @@ AI assistants often cite superseded regulatory provisions. RegChrono versions ev
 <br>
 
 <a href="https://github.com/Rajan8795">
-<img src="https://img.shields.io/badge/REPO-ff0040?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/REPO-ef4444?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
 </a>
 
 </td>
@@ -755,7 +822,7 @@ Uses an LLM with a fixed output schema to extract terms from the Key Fact Statem
 <br>
 
 <a href="https://github.com/Rajan8795">
-<img src="https://img.shields.io/badge/REPO-ff0040?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/REPO-8b5cf6?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
 </a>
 
 </td>
@@ -774,17 +841,51 @@ Converts user-provided incident details into structured complaint information wi
 
 `Python` `REST APIs` `Validation` `Reusable Components`
 
+<br>
+
+<a href="http://fir-assistantt.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-10b981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a0a"/>
+</a>
+
 </td>
 
 <td width="50%" align="center" style="background:linear-gradient(135deg,#0d0d0d,#000000);">
 
-## 🍽️ Restaurant Recommendation & Cuisine Classification
+## 🍽️ Restaurant Recommendation System
 
 **Built during Cognifyz ML Internship**
 
-Preference-based restaurant recommender with quality evaluation, plus a Scikit-learn cuisine classifier covering data cleaning, feature engineering, training and evaluation.
+Matches sample user preferences to restaurants and evaluates the quality of its recommendations.
 
-`Python` `Scikit-learn` `Pandas`
+`Python` `Pandas` `Recommendation Systems` `Evaluation`
+
+<br>
+
+<a href="https://github.com/Rajan8795">
+<img src="https://img.shields.io/badge/REPO-3b82f6?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td colspan="2" width="100%" align="center" style="background:linear-gradient(135deg,#1a0010,#050002);">
+
+## 🍜 Cuisine Classification Model
+
+**Built during Cognifyz ML Internship**
+
+Scikit-learn classifier predicting restaurant cuisine, covering data cleaning, feature engineering, training and evaluation.
+
+`Python` `Scikit-learn` `Feature Engineering` `Model Evaluation`
+
+<br>
+
+<a href="https://github.com/Rajan8795">
+<img src="https://img.shields.io/badge/REPO-8b5cf6?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
+</a>
 
 </td>
 
@@ -797,51 +898,7 @@ Preference-based restaurant recommender with quality evaluation, plus a Scikit-l
 
 <div align="center">
 
-# 🖥️ PORTFOLIO TERMINAL
-
-```text
-┌──(rajan㉿kali)-[~/portfolio]
-└─$ whoami
-Rajan Prajapati — Software Engineer | Backend Engineer | Ethical Hacker | Security Tester | Bug Hunter
-┌──(rajan㉿kali)-[~/portfolio]
-└─$ cat experience.txt
-Software Development Intern @ Amroha Police (Jun 2026)
-Cybersecurity Intern @ APCSIP-2026, Amroha Police (Jun 2026, On-site)
-Machine Learning Intern @ Cognifyz Technologies (Jul 2025, Remote)
-┌──(rajan㉿kali)-[~/portfolio]
-└─$ cat ctf.txt
-[+] Flag Hunter 2.1 — Outstanding Performance ⭐ (Jun 2026)
-[+] Cyber Apocalypse CTF 2026: The Salt Crown — HTB (Jul 2026)
-┌──(rajan㉿kali)-[~/portfolio]
-└─$ cat certificates.txt
-[+] Intro to Software Engineering Job Simulation — Commonwealth Bank x Forage (Dec 2026)
-[+] ML & Data Science Job Oriented Training — CodeSquadz x AKGEC (Jun-Jul 2026)
-┌──(rajan㉿kali)-[~/portfolio]
-└─$ cat skills.txt
-[+] OWASP Top 10           [+] Authentication & Authorization
-[+] Burp Suite / ZAP       [+] RBAC & Access Control
-[+] Nmap / Wireshark       [+] JWT / Session Security
-[+] Manual Web/API Testing [+] Vulnerability Assessment
-[+] Python / FastAPI       [+] Django / REST APIs
-[+] React / Tailwind       [+] PostgreSQL / MongoDB / MySQL
-[+] DSA / OOP / DBMS       [+] ML / LLMs / RAG
-┌──(rajan㉿kali)-[~/portfolio]
-└─$ ls projects/
-ChainShield/  PasswordStrengthChecker/  CoalGuardAI/  SecurityResearch/  RegChrono/  LoanLens/  FIRAssistant/
-┌──(rajan㉿kali)-[~/portfolio]
-└─$ status --live
-[✔] Learning     [✔] Testing     [✔] Building
-[✔] Securing     [✔] Improving   [●] Open to opportunities
-┌──(rajan㉿kali)-[~/portfolio]
-└─$ contact --open
-LinkedIn ✔   GitHub ✔   LeetCode ✔   HackTheBox ✔
-```
-
-</div>
-
----
-
-<div align="center">
+<a name="achievements"></a>
 
 # 🏆 ACHIEVEMENTS
 
@@ -866,15 +923,35 @@ LinkedIn ✔   GitHub ✔   LeetCode ✔   HackTheBox ✔
 
 <div align="center">
 
+<a name="github"></a>
+
 # 📊 GITHUB ACTIVITY 
 
-<img src="https://github-readme-stats.vercel.app/api?username=Rajan8795&show_icons=true&hide_border=true&theme=radical&rank_icon=github&include_all_commits=true&icon_color=ff1b6b&title_color=ff0040&text_color=ffffff&bg_color=0a0a0a" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Rajan8795&show_icons=true&hide_border=true&theme=radical&rank_icon=github&include_all_commits=true&icon_color=06b6d4&title_color=ec4899&text_color=ffffff&bg_color=0a0a0a" height="180"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajan8795&layout=compact&hide_border=true&theme=radical&title_color=ff0040&text_color=ffffff&bg_color=0a0a0a" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajan8795&layout=compact&hide_border=true&theme=radical&title_color=ec4899&text_color=ffffff&bg_color=0a0a0a" height="180"/>
 
 <br>
 
-<img src="https://streak-stats.demolab.com?user=Rajan8795&theme=radical&hide_border=true&background=0a0a0a&ring=ff0040&fire=ff1b6b&currStreakLabel=ff0040"/>
+<img src="https://streak-stats.demolab.com?user=Rajan8795&theme=radical&hide_border=true&background=0a0a0a&ring=7c3aed&fire=f59e0b&currStreakLabel=06b6d4"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### 📌 PINNED REPOSITORIES (live)
+
+<a href="https://github.com/Rajan8795/CCC-project-day1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Rajan8795&repo=CCC-project-day1&theme=radical&hide_border=true&bg_color=0a0a0a&title_color=ec4899&icon_color=06b6d4&text_color=ffffff"/></a>
+<a href="https://github.com/Rajan8795/password-strengthchecker"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Rajan8795&repo=password-strengthchecker&theme=radical&hide_border=true&bg_color=0a0a0a&title_color=ec4899&icon_color=06b6d4&text_color=ffffff"/></a>
+<a href="https://github.com/Rajan8795/SIH-Coal-Solution-"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Rajan8795&repo=SIH-Coal-Solution-&theme=radical&hide_border=true&bg_color=0a0a0a&title_color=ec4899&icon_color=06b6d4&text_color=ffffff"/></a>
+
+<br>
+
+### 🧩 LEETCODE STATS (live)
+
+<a href="https://leetcode.com/u/Rajan_Prajapati/"><img src="https://leetcard.jacoblin.cool/Rajan_Prajapati?theme=dark&font=Fira%20Code&ext=heatmap" width="80%"/></a>
 
 </div>
 
@@ -885,16 +962,6 @@ LinkedIn ✔   GitHub ✔   LeetCode ✔   HackTheBox ✔
 # 🐍 CONTRIBUTION SNAKE 
 
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake"/>
-
-</div>
-
----
-
-<div align="center">
-
-# 📈 CONTRIBUTION GRAPH 
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rajan8795&bg_color=0a0a0a&color=ff1b6b&line=ff0040&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" width="95%"/>
 
 </div>
 
@@ -1038,7 +1105,7 @@ Security Automation
 
 # 🌙 SECURITY MINDSET
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2400&pause=600&color=FF1B6B&center=true&vCenter=true&width=750&lines=Think+Like+an+Attacker.;Validate+Like+a+Tester.;Fix+Like+a+Defender.;Build+Reliable+Backends.;Document+Every+Finding.;Retest+Before+You+Trust." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2400&pause=600&color=06B6D4&center=true&vCenter=true&width=750&lines=Think+Like+an+Attacker.;Validate+Like+a+Tester.;Fix+Like+a+Defender.;Build+Reliable+Backends.;Document+Every+Finding.;Retest+Before+You+Trust." />
 
 </div>
 
@@ -1046,16 +1113,60 @@ Security Automation
 
 <div align="center">
 
+# 💼 OPEN TO
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### 🧑‍💻 Roles
+Software Engineer Intern
+Backend Developer Intern
+AI / ML Engineer Intern
+Security Intern
+
+</td>
+<td width="33%" align="center">
+
+### 🛠️ I Can Help With
+REST APIs (FastAPI / Django)
+Full-stack React apps
+LLM / RAG prototypes
+Web & API security testing
+
+</td>
+<td width="33%" align="center">
+
+### 📬 Reach Me
+Best via LinkedIn
+GitHub issues & PRs welcome
+Open to hackathons & collabs
+
+</td>
+</tr>
+</table>
+
+<a href="https://www.linkedin.com/in/rajanprajapati8795/"><img src="https://img.shields.io/badge/HIRE%20ME-ON%20LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="SWE_Resume_Updated_.pdf"><img src="https://img.shields.io/badge/DOWNLOAD-RESUME-ec4899?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/></a>
+
+</div>
+
+---
+
+<div align="center">
+
+<a name="connect"></a>
+
 # 🤝 CONNECT
 
 <a href="https://www.linkedin.com/in/rajanprajapati8795/">
-<img src="https://img.shields.io/badge/LinkedIn-ff0040?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a"/>
 </a>
 <a href="https://leetcode.com/u/Rajan_Prajapati/">
-<img src="https://img.shields.io/badge/LeetCode-ff1b6b?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/LeetCode-06b6d4?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0a0a0a"/>
 </a>
 <a href="https://github.com/Rajan8795">
-<img src="https://img.shields.io/badge/GitHub-ff0040?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
+<img src="https://img.shields.io/badge/GitHub-ec4899?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
 </a>
 <a href="https://profile.hackthebox.com/profile/019c526e-791f-7191-8c4b-765e34d264d1">
 <img src="https://img.shields.io/badge/HackTheBox-9fef00?style=for-the-badge&logo=hackthebox&logoColor=black"/>
@@ -1067,10 +1178,16 @@ Security Automation
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&text=LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20TEST%20%E2%80%A2%20SECURE&fontSize=24&fontColor=ffffff&animation=twinkling&color=0:0a0000,25:ff0040,55:ff1b6b,80:0a0a0a,100:1a001a" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&text=LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20TEST%20%E2%80%A2%20SECURE&fontSize=24&fontColor=ffffff&animation=twinkling&color=0:0f0c29,25:7c3aed,50:ec4899,75:f59e0b,100:06b6d4" width="100%"/>
 
-### 🔴 Learn • 🌸 Build • 🖤 Secure
+### 🟣 Learn • 🔵 Build • 🟢 Test • 🌸 Secure
 
 **Authorized Testing • Responsible Research • Secure Systems**
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=EC4899&center=true&vCenter=true&width=600&lines=Made+with+%E2%9D%A4%EF%B8%8F+by+Rajan+Prajapati" alt="Made with love by Rajan Prajapati"/>
+
+### Made with ❤️ by **Rajan Prajapati**
 
 </div>
